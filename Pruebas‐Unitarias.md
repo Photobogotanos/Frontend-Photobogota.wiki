@@ -70,9 +70,9 @@ El repositorio cuenta con automatización de análisis de calidad y seguridad me
 
 ## 6. Evidencia y Documentación Adjunta
 
-📁 **Repositorio de Evidencias en Google Drive:**  
+**Repositorio de Evidencias en Google Drive:**  
 Para consultar los artefactos generados, reportes en HTML, capturas de pantalla de la ejecución y logs de las pruebas unitarias del backend, accede a la carpeta pública del proyecto:  
-👉 [Carpeta Drive: PRUEBAS UNITARIAS](https://drive.google.com/drive/folders/1M8_ryOtfh9zdKM0ANqXXd52lUI92a7mn?usp=sharing)
+[Carpeta Drive: PRUEBAS UNITARIAS](https://drive.google.com/drive/folders/1M8_ryOtfh9zdKM0ANqXXd52lUI92a7mn?usp=sharing)
 
 ---
 
