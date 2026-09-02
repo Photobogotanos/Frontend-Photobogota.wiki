@@ -7,7 +7,7 @@ Documento compilado de las pruebas de calidad del proyecto bajo el marco **ISO/I
 | Página | Sección | Estado | Resumen |
 |---|---|---|---|
 | [Accesibilidad](Accesibilidad) | Accesibilidad & Usabilidad (Lighthouse / ISO 25010) | Completo | 32 módulos evaluados. Promedio de accesibilidad: **87.84%** (rango 79–96%). |
-| [Pruebas Unitarias](Pruebas-Unitarias) | Pruebas Unitarias (JUnit 5 & Mockito) | Completo | Cobertura en Backend Spring Boot 3 (Java 21/25) y aislamiento con Mockito. |
+| [Pruebas Unitarias](Pruebas‐Unitarias) | Pruebas Unitarias (JUnit 5 & Mockito) | Completo | Cobertura en Backend Spring Boot 3 (Java 21/25) y aislamiento con Mockito. |
 | [Pruebas E2E](Pruebas-E2E) | Pruebas E2E (Playwright) | Parcial | Módulo Login implementado y validado; flujos restantes en proceso. |
 | [Pruebas de Rendimiento](Pruebas-de-Rendimiento) | Carga y Estrés (JMeter) | Parcial | Metodología y entorno definidos; recolección de métricas finales en curso. |
 
