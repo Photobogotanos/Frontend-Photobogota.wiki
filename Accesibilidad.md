@@ -98,4 +98,4 @@ Tras auditar los 32 módulos de la plataforma, la aplicación **PhotoBogotá** a
 ## 7. Evidencia y Documentación Adjunta
 
 - **Hoja de Cálculo Oficial de Usabilidad:** [Informe Usabilidad PHOTOBOGOTA](https://docs.google.com/spreadsheets/d/11EVQEbjhJfp8KyW7N7sW0DVHf1mUVmlTnjd1waHrtzY/edit?usp=drive_link)
-- **Carpeta Drive con Capturas, Auditorías y Reportes PDF:** [PRUEBAS DE USABILIDAD PB 3311942](https://drive.google.com/drive/folders/1JuFH2s8N7nJwPXqnXSon4i5cVFCrWLp-?usp=sharing)
+- **Carpeta Drive con Capturas, Auditorías y Reportes PDF:** [PRUEBAS DE USABILIDAD](https://drive.google.com/drive/folders/1JuFH2s8N7nJwPXqnXSon4i5cVFCrWLp-?usp=sharing)
