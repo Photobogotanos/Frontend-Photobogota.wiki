@@ -72,11 +72,15 @@ Evaluación de tiempos de respuesta y comportamiento bajo carga concurrente con 
 
 Todas las capturas, auditorías, trazas de Playwright, reportes HTML de JaCoCo e informes detallados están disponibles en Google Drive:
 
+<div align="center">
+
 | Dimensión                    | Enlace |
 |-----------------------------|--------|
 | Accesibilidad y Usabilidad  | [Abrir carpeta](https://drive.google.com/drive/folders/1JuFH2s8N7nJwPXqnXSon4i5cVFCrWLp-?usp=sharing) |
 | Pruebas Unitarias (Backend) | [Abrir carpeta](https://drive.google.com/drive/folders/1M8_ryOtfh9zdKM0ANqXXd52lUI92a7mn?usp=sharing) |
 | Pruebas End-to-End          | [Abrir carpeta](https://drive.google.com/drive/folders/14twyEh1tYHkR4CVctSn2WKQVqoVYOitn?usp=sharing) |
+
+</div>
 
 ---
 
