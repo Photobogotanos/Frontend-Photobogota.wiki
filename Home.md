@@ -17,9 +17,7 @@
 
 > **Resultado consolidado del sistema**
 
-$$
-\text{Índice Global} = \frac{87.84\% + 87.20\% + 83.33\%}{3} = \mathbf{86.12\%}
-$$
+$$ \text{Índice Global} = \frac{87.84 + 87.20 + 83.33}{3} \text{\%} = 86.12 \text{\%} $$
 
 <div align="center">
 
