@@ -24,7 +24,7 @@ $$ \text{Índice Global} = \frac{87.84 + 87.20 + 83.33}{3} \text{\%} = 86.12 \te
 | Dimensión                                                                 | Resultado  | Estado        |
 | ------------------------------------------------------------------------- | ---------- | ------------- |
 | [**Accesibilidad**](Accesibilidad)                           | **87.84%** | ✅ Cumple      |
-| [**Pruebas Unitarias**](Pruebas-Unitarias)                                | **87.20%** | ✅ Cumple      |
+| [**Pruebas Unitarias**](Pruebas‐Unitarias)                                | **87.20%** | ✅ Cumple      |
 | [**Pruebas E2E**](Pruebas-E2E)                                            | **83.33%** | ✅ Cumple      |
 | **Índice Global**                                                         | **86.12%** | 🟢 **Óptimo** |
 
