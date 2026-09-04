@@ -140,17 +140,6 @@ Las pruebas cubren los siguientes pilares de la norma:
 
 </details>
 
----
-
-## 💡 Recomendaciones
-
-1. Priorizar la mejora del módulo **Crear cuenta admin** (contraste y atributos ARIA).
-2. Mantener revisiones periódicas de accesibilidad al agregar nuevos módulos.
-3. Atender el rendimiento (58.06%) en paralelo, ya que afecta la experiencia general.
-4. Integrar Lighthouse y `eslint-plugin-jsx-a11y` en el pipeline de CI/CD.
-
----
-
 ## 📂 Evidencias
 
 | Recurso                              | Enlace |
