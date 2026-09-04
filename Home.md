@@ -19,7 +19,7 @@ $$\text{Índice Global de Calidad} = \frac{\text{Accesibilidad (87.84\%)} + \tex
 | Página / Sección | Módulo / Cobertura | Estado | Estándar / Herramienta | Resultado Obtenido |
 |---|---|:---:|---|:---:|
 | [**Accesibilidad y Usabilidad**](Accesibilidad) | 32 Módulos / Vistas de la App | 🟢 Completo | ISO/IEC 25010 / WCAG 2.1 / Google Lighthouse | **87.84%** *(Promedio Accesibilidad)* |
-| [**Pruebas Unitarias**](Pruebas-Unitarias) | Backend Spring Boot (9 Paquetes) | 🟢 Completo | ISO/IEC 25010 / JUnit 5 / JaCoCo & SonarCloud | **87.20%** *(84.39% SonarCloud / 90% JaCoCo)* |
+| [**Pruebas Unitarias**](Pruebas‐Unitarias) | Backend Spring Boot (9 Paquetes) | 🟢 Completo | ISO/IEC 25010 / JUnit 5 / JaCoCo & SonarCloud | **87.20%** *(84.39% SonarCloud / 90% JaCoCo)* |
 | [**Pruebas E2E**](Pruebas-E2E) | 132 Tests Automatizados (16 Suites) | 🟢 Completo | ISO/IEC 25010 / Playwright (3 Navegadores) | **83.33%** *(Tasa de éxito efectiva)* |
 | [**Pruebas de Rendimiento**](Pruebas-de-Rendimiento) | Carga y Estrés de Servidor | 🟡 Parcial | Apache JMeter & Lighthouse Performance | **58.06%** *(Lighthouse) / JMeter en proceso* |
 
