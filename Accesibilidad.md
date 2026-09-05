@@ -140,6 +140,8 @@ Las pruebas cubren los siguientes pilares de la norma:
 
 </details>
 
+---
+
 ## 📂 Evidencias
 
 | Recurso                              | Enlace |
