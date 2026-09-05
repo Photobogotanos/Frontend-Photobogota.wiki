@@ -44,7 +44,7 @@ $$
 | **Accesibilidad y Usabilidad** | 32 módulos / vistas              | 🟢 Completo | ISO/IEC 25010 · WCAG 2.1 · Lighthouse    | **87.84%**                               |
 | **Pruebas Unitarias**          | Backend Spring Boot (9 paquetes) | 🟢 Completo | JUnit 5 · JaCoCo · SonarCloud            | **87.20%** *(Sonar 84.39% / JaCoCo 90%)* |
 | **Pruebas End-to-End**         | 132 tests · 16 suites            | 🟢 Completo | Playwright (Chromium · Firefox · WebKit) | **83.33%** *(110/132 exitosas)*          |
-| **Pruebas de Rendimiento**     | 16 escenarios · Carga y estrés   | 🟢 Completo | Apache JMeter                            | **71.44%** *(promedio de éxito)*         |
+| **Pruebas de Rendimiento**     | 16 escenarios · Carga y estrés   | 🟢 Completo | Apache JMeter                            | **71.44%**        |
 
 ---
 
